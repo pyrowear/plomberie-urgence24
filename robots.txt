@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://plomberie-urgence24.fr/sitemap.xml
